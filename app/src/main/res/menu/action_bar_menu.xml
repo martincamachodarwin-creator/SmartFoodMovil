@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/mi_perfil"
+        android:icon="@mipmap/mi_perfil_icon_foreground"
+        android:title="Mi perfil"
+        app:showAsAction="never"
+        />
+    <item
+        android:id="@+id/cambiar_idioma"
+        android:icon="@mipmap/cambiar_idioma_icon_foreground"
+        android:title="Cambiar idioma"
+        app:showAsAction="never"
+        />
+    <item
+        android:id="@+id/notificaciones"
+        android:icon="@mipmap/notificaciones_icon_foreground"
+        android:title="Notificaciones"
+        app:showAsAction="never"
+        />
+    <item
+        android:id="@+id/cerrar_sesion"
+        android:title="Cerrar sesión"
+        app:showAsAction="never"
+        />
+</menu>

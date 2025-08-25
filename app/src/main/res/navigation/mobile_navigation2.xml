@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation2"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.tarea.productos2.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_mi_comida"
+        android:name="com.tarea.productos2.ui.GestionarMiComida.MiComidaFragment"
+        android:label="@string/mi_comida"
+        tools:layout="@layout/fragment_mi_comida" />
+
+    <fragment
+        android:id="@+id/navigation_listas"
+        android:name="com.tarea.productos2.ui.GestionarListas.GestionarListasFragment"
+        android:label="@string/listas"
+        tools:layout="@layout/fragment_lista_compras" />
+    <fragment
+        android:id="@+id/navigation_alertas_caducidad"
+        android:name="com.tarea.productos2.ui.Alertas.AlertasFragment"
+        android:label="@string/alertasCaducidad"
+        tools:layout="@layout/fragment_alertas" />
+</navigation>

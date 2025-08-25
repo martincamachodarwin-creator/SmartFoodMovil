@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">SmartFood</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in" translatable="false">Sign in or register</string>
+    <string name="action_sign_in_short" translatable="false">Sign in</string>
+    <string name="welcome" translatable="false">"Welcome !"</string>
+    <string name="invalid_username" translatable="false">Not a valid username</string>
+    <string name="invalid_password" translatable="false">Password must be >5 characters</string>
+    <string name="login_failed" translatable="false">"Login failed"</string>
+    <string name="username_login">Nombre de usuario</string>
+    <string name="password_login">Contraseña</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="register_button">Crear cuenta</string>
+    <string name="name_register">Nombre</string>
+    <string name="fecha_nacimiento_register">Fecha de nacimiento(Formato:dd/MM/yyyy)</string>
+    <string name="password_register">Contraseña</string>
+    <string name="sexo">Sexo</string>
+    <string-array name="sexo_array">
+        <item>M</item>
+        <item>F</item>
+    </string-array>
+    <string name="correo_register">Correo</string>
+    <string name="regresar_button">Regresar</string>
+    <string name="title_activity_mi_perfil" translatable="false">MiPerfilActivity</string>
+    <string name="nombre_completo">Nombre</string>
+    <string name="fecha_nacimiento_ver">Fecha de nacimiento</string>
+    <string name="sexo_ver">Sexo</string>
+    <string name="correo_ver">Correo</string>
+    <string name="gestionar_usarios">Gestionar usuarios</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="editar">Editar</string>
+    <string name="actualizar_button">Actualizar</string>
+    <string name="gestionar_ingredientes">Gestionar ingredientes</string>
+    <string name="add_ingrediente_button">Añadir ingrediente</string>
+    <string name="name_ingrediente">Nombre del ingrediente</string>
+    <string name="tipo_alimento">Tipo de alimento</string>
+    <string name="categoria">Categoría</string>
+    <string name="fot_buen_estado_button">Foto en buen estado</string>
+    <string name="foto_mal_estado_button">Foto en mal estado</string>
+    <string name="crear_alimento">Crear ingrediente</string>
+
+    <string-array name="categoria_array">
+        <item>PAN, PASTA, CEREALES Y AZÚCAR</item>
+        <item>GRASAS, ACEITES Y MANTEQUILLAS</item>
+        <item>CARNES, PESCADOS Y HUEVOS</item>
+        <item>FRUTAS</item>
+        <item>LACTEOS</item>
+        <item>VERDURAS Y HORTALIZAS</item>
+    </string-array>
+
+    <string-array name="tipo_alimento_array">
+        <item>FRESCOS</item>
+        <item>CONSERVAS</item>
+        <item>CONGELADOS</item>
+    </string-array>
+
+    <string-array name="unidad_array">
+        <item>Kg</item>
+        <item>g</item>
+        <item>L</item>
+        <item>ml</item>
+        <item>u</item>
+    </string-array>
+
+    <string-array name="ubicacion_array">
+        <item>DESPENSA</item>
+        <item>NEVERA</item>
+        <item>CONGELADOR</item>
+        <item>ENCIMERA</item>
+    </string-array>
+    <string name="title_activity_usuario_main">UsuarioMainActivity</string>
+    <string name="mi_comida">Mi comida</string>
+    <string name="listas">Listas</string>
+    <string name="alertasCaducidad">Alertas de caducidad</string>
+    <string name="despensa">Despensa</string>
+    <string name="nevera">Nevera</string>
+    <string name="congelador">Congelador</string>
+    <string name="encimera">Encimera</string>
+    <string name="nombre_de_la_lista">Nombre de la lista</string>
+    <string name="crear_lista_button">Crear lista</string>
+    <string name="add_lista_compra_button">Crear nueva lista</string>
+    <string name="ver_lista">Ver</string>
+    <string name="add_item_lista_compra_button">Añadir alimento</string>
+    <string name="cantidad_items">Cantidad</string>
+    <string name="alimento_spinner_text">Alimento</string>
+    <string name="unidad_spinner_text">Unidad</string>
+    <string name="add_alimento_lista_button">Añadir alimento</string>
+    <string name="comprar_producto">Comprar</string>
+    <string name="fecha_caducidad">Fecha de caducidad. Formato: dd/MM/yyyy</string>
+    <string name="ubicacion_text">Ubicación</string>
+    <string name="comprar_button">Comprar</string>
+    <string name="pan">PAN, PASTA, CEREALES Y AZÚCAR</string>
+    <string name="grasas">GRASAS, ACEITES Y MANTEQUILLAS</string>
+    <string name="carnes">CARNES, PESCADOS Y HUEVOS</string>
+    <string name="frutas">FRUTAS</string>
+    <string name="lacteos">LACTEOS</string>
+    <string name="verduras">VERDURAS Y HORTALIZAS</string>
+    <string name="correo_login">Correo electrónico</string>
+    <string name="puedo_comerlo">¿Puedo comerlo?</string>
+    <string name="comprobar">Tomar foto y comprobar</string>
+    <string name="alimento_comprobar_spinner_text">Seleccione el producto</string>
+    <string name="explicacion_comprobar">Seleccione el producto que desea comprobar y luego tome la foto del mismo a través del botón</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

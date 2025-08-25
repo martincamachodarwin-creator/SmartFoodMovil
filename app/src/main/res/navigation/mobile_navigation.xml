@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_gestionar_usuarios">
+
+    <fragment
+        android:id="@+id/navigation_gestionar_usuarios"
+        android:name="com.tarea.productos2.ui.GestionarUsuarios.GestionarUsuariosFragment"
+        android:label="@string/gestionar_usarios"
+        tools:layout="@layout/fragment_gestionar_usuarios" />
+
+    <fragment
+        android:id="@+id/navigation_gestionar_ingredientes"
+        android:name="com.tarea.productos2.ui.GestionarIngredientes.GestionarIngredientesFragment"
+        android:label="@string/gestionar_ingredientes"
+        tools:layout="@layout/fragment_gestionar_ingredientes" />
+
+</navigation>

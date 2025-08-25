@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartFood</string>
+    <string name="title_home">Inicio</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notificaciones</string>
+    <string name="title_activity_login">Login</string>
+    <string name="prompt_email">Correo</string>
+    <string name="prompt_password">Contraseña</string>
+    <string name="username_login">Nombre de usuario</string>
+    <string name="password_login">Contraseña</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="register_button">Crear cuenta</string>
+    <string name="name_register">Nombre</string>
+    <string name="fecha_nacimiento_register">Fecha de nacimiento</string>
+    <string name="password_register">Contraseña</string>
+    <string name="sexo">Género</string>
+    <string name="correo_register">Correo</string>
+    <string name="regresar_button">Regresar</string>
+    <string name="nombre_completo">Nombre</string>
+    <string name="fecha_nacimiento_ver">Fecha de nacimiento</string>
+    <string name="sexo_ver">Género</string>
+    <string name="correo_ver">Correo</string>
+    <string name="gestionar_usarios">Gestionar usuarios</string>
+    <string name="editar">Editar</string>
+</resources>
